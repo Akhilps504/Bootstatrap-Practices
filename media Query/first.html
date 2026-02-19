@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+            font-size: 4rem;
+            font-weight: bolder;
+            color: brown;
+            transition: all 1s linear;
+        }
+        @media ( max-width:992px) and (min-width:768px) {
+            h1{
+                text-align: center;
+                font-size: 2rem;
+                font-weight: 300;
+                color: rgb(55, 1, 1);
+            }
+        }
+        @media  (max-width:768px) and (min-width:576px) {
+            h1{
+                text-align: center;
+                font-size: 1rem;
+                font-weight:150;
+                color:green;
+            }  
+        }
+    </style>
+</head>
+<body>
+    <h1>This is the media query page </h1>
+</body>
+</html>
